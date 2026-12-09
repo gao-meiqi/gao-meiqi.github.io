@@ -31,3 +31,13 @@ Wilson-loop correlators provide a universal interface between microscopic gauge 
 Beyond its role in soft high-energy scattering, the Wilson-loop correlation function represents a fundamental gauge-invariant probe of extended color correlations. 
 Similar non-local observables arise across diverse areas of non-perturbative gauge theory, from confinement and finite-temperature physics to recent studies of quantum entanglement. 
 Improving their first-principles determination therefore benefits not only phenomenological applications but also our broader understanding of gauge-field correlations.
+
+
+===============
+PRL Acceptance Criteria
+Submitted manuscripts should significantly advance fundamental or applied physical science by meeting one or more of the following criteria:
+
+Open a new research area, or a new avenue within an established area.
+Solve, or make essential steps towards solving, a critical problem.
+Introduce techniques or methods with highly significant impact.
+Be of unusual intrinsic interest to PRL's broad audience.
